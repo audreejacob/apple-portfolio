@@ -368,3 +368,23 @@ body {
 }
 
 .flip a.btn-lime { font-family: 'Nata Sans', sans-serif; }
+
+.picnic-wrap { position: relative; }
+
+@media (max-width: 600px) {
+  .navbar { top: 8px; right: 8px; }
+  .navbar .nav-links { gap: 5px; }
+  .navbar .nav-links a { padding: 3px 11px; font-size: 12px; border-width: 2px; }
+
+  .hero-overlay { padding: 0; }
+  .hero-bio { position: absolute; top: 17%; left: 10%; max-width: 80%; margin: 0; text-align: left; }
+  .hero-bio h1 { font-size: 30px; margin-bottom: 6px; }
+  .hero-bio p { font-size: 13px; line-height: 1.45; margin-bottom: 14px; max-width: 250px; }
+  .hero-bio .btn-lime { padding: 4px 14px; font-size: 12px; }
+  .worm-wrapper { width: 50%; height: auto; }
+  .worm-hole { width: 40%; }
+  .worm-body { width: 90%; bottom: 8%; right: 6%; }
+
+  .work { padding-left: 2vw; padding-right: 2vw; }
+  .recipe { position: relative; left: auto; top: auto; width: 92%; margin: 24px auto 40px; rotate: 0deg; }
+}
