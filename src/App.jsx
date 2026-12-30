@@ -9,9 +9,10 @@ import wormHole from './assets/worm-hole.svg';
 import wormBody from './assets/worm-body.svg';
 
 export default function App() {
-  return (
-    <div className="portfolio-page">
-      <header className="navbar">
+return (
+  <div className="portfolio-page">
+    <DesktopNote />
+    <header className="navbar">
         <nav className="nav-links">
           <a href="#work">work</a>
           <a href="#about">about</a>
