@@ -60,6 +60,12 @@ export function FlipBook() {
           </motion.div>
         )}
       </div>
+{(at === 2 || at === 3) && (
+  <a className="btn-lime" href="https://qwic-hackher.vercel.app/" target="_blank" rel="noreferrer">
+    visit the HackHer site
+  </a>
+)}
+
       <div className="flip-controls">
         <button onClick={() => go(-1)} disabled={at === 0} aria-label="Previous page">‹</button>
         <span>{at + 1} / {spreads.length}</span>

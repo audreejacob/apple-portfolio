@@ -18,23 +18,18 @@ export default function App() {
         </nav>
       </header>
 
-      {/* 1. HERO APPLE SECTION */}
       <section className="hero-section">
         <img src={heroAppleBg} alt="" className="hero-bg-img" />
-
         <div className="hero-overlay">
-          {/* Left Bio + Right Wiggling Worm */}
           <div className="hero-main">
             <div className="hero-bio">
               <TypingAnimation>Hi! I’m Audree.</TypingAnimation>
               <p className="hero-description">
-                
                 I am a passionate designer aiming to create meaningful
                 experiences for users around the world.
               </p>
               <a href="#work" className="btn-lime">view projects</a>
             </div>
-
             <div className="worm-wrapper" title="Say hi!">
               <img src={wormHole} alt="" className="worm-hole" />
               <img src={wormBody} alt="Wiggling apple worm" className="worm-body" />
@@ -47,6 +42,14 @@ export default function App() {
         <div className="gingham" />
         <Work />
         <Picnic />
+        <footer id="contact" className="footer">
+          <h2>say hi!</h2>
+          <nav>
+            <a href="mailto:jacobaudree@gmail.com"><small>#4011</small>email</a>
+            <a href="https://github.com/audreejacob" target="_blank" rel="noreferrer"><small>#4129</small>GitHub</a>
+            <a href="https://www.linkedin.com/in/audreejacob" target="_blank" rel="noreferrer"><small>#4017</small>LinkedIn</a>
+          </nav>
+        </footer>
       </main>
     </div>
   );

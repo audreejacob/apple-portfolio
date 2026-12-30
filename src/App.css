@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Nata+Sans&family=Sue+Ellen+Francisco&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Reenie+Beanie&display=swap');
 @import "tailwindcss";
 :root {
@@ -277,3 +278,93 @@ body {
 .flip { max-width: min(1100px, 115vh); }
 .book { max-width: none; }
 #work { scroll-margin-top: 20px; }
+
+/* PLU stickers in the nav */
+.navbar { background: none; box-shadow: none; padding: 0; }
+.navbar .nav-links { gap: 10px; }
+.navbar .nav-links a, .hero-bio .btn-lime {
+  display: inline-grid; justify-items: center; padding: 8px 20px;
+  border-radius: 50%; border: 3px solid var(--apple-cream);
+  background: var(--apple-red); color: var(--apple-cream) !important;
+  box-shadow: 0 2px 5px rgba(0,0,0,.2); rotate: -4deg;
+}
+.navbar .nav-links a:nth-child(2) { background: #ecdf75; color: var(--apple-red) !important; rotate: 3deg; }
+.navbar .nav-links a:nth-child(3) { background: var(--lime-green); rotate: -2deg; }
+.navbar a::before, .hero-bio .btn-lime::before { content: "#1013"; font-size: 9px; }
+.navbar a:nth-child(2)::before { content: "#1031"; }
+.navbar a:nth-child(3)::before { content: "#4017"; }
+.navbar a:hover, .hero-bio .btn-lime:hover { rotate: 0deg; transform: translateY(-3px); }
+
+/* Apple button for HackHer */
+.flip a.btn-lime { display: table; position: relative; margin: 30px auto 0; padding: 18px 28px;
+  border-radius: 48% 48% 45% 45%; background: var(--apple-red); }
+.flip a.btn-lime::before { content: ""; position: absolute; top: -12px; left: 50%;
+  width: 5px; height: 18px; border-radius: 3px; background: #6b4226; }
+.flip a.btn-lime::after { content: ""; position: absolute; top: -10px; left: 54%;
+  width: 20px; height: 11px; border-radius: 100% 0; background: var(--lime-green); }
+
+/* About me */
+.bio-note { position: absolute; left: 14%; top: 26%; width: 36%; padding: 2%; rotate: -2deg;
+  background: var(--apple-cream); text-align: left; font-size: 1.4vw; line-height: 1.5; }
+.socials { position: absolute; left: 66%; top: 91%; display: flex; gap: 16px; }
+.socials a { color: #fff; }
+@media (max-width: 820px) { .bio-note { font-size: 10px; } }
+.touch { left: 66%; }
+
+
+@keyframes squish { 50% { scale: .9 1.08; } }
+
+/* Notepad About me */
+.bio-note {
+  --line: 1.9vw;
+  left: 13%; top: 26%; width: 38%; rotate: -2deg;
+  padding: var(--line) 2.2vw; border-radius: 18px;
+  font-size: 1.25vw; line-height: var(--line); color: #4a3322;
+  background: repeating-linear-gradient(transparent 0 calc(var(--line) - 1px), #b9b09c 0 var(--line)) #f7f1dd;
+  box-shadow: 0 8px 16px rgba(0,0,0,.25);
+}
+@media (max-width: 820px) { .bio-note { --line: 16px; font-size: 10.5px; width: 56%; left: 8%; } }
+
+/* Gingham contact footer */
+.grass { padding-bottom: 0; }
+.footer { padding: 48px 20px 56px; background: url('./assets/gingham-bg.png'); background-size: auto 160px; }
+.footer h2 { display: inline-block; padding: 6px 26px; margin-bottom: 24px; border-radius: 14px;
+  background: var(--apple-cream); font: 36px 'Mystery Quest', cursive; }
+.footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; }
+.footer a { display: grid; place-content: center; width: 150px; height: 96px; border-radius: 50%;
+  border: 5px solid var(--apple-cream); background: var(--apple-red); color: var(--apple-cream);
+  text-decoration: none; font: 26px 'Mystery Quest', cursive; rotate: -5deg;
+  box-shadow: 0 4px 10px rgba(0,0,0,.2); }
+.footer a:nth-child(2) { background: #ecdf75; color: var(--apple-red); rotate: 4deg; }
+.footer a:nth-child(3) { background: #6f8a2c; rotate: -2deg; }
+.footer small { font: 600 10px 'Alexandria', sans-serif; }
+.footer a:hover { rotate: 0deg; translate: 0 -4px; }
+
+.recipe { position: absolute; z-index: 3; left: 8%; top: 25%; width: 50%; rotate: -2deg;
+  container-type: inline-size; color: #4a3322; text-align: left; }
+.recipe svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible;
+  filter: drop-shadow(0 8px 10px rgba(0,0,0,.25)); }
+.recipe path { fill: #f7f0da; stroke: #c23a2e; stroke-width: 5px; }
+.recipe > :not(svg) { position: relative; }
+.recipe h3, .recipe h4, .recipe .serves { font-family: 'Sue Ellen Francisco', cursive; color: #c23a2e; }
+.recipe h3 { padding-top: 7cqw; text-align: center; font-size: 8cqw; line-height: 1; }
+.recipe .serves { margin: 0 8cqw; padding-bottom: 1cqw; text-align: center; font-size: 4cqw;
+  border-bottom: 1px solid #8a7660; }
+.recipe h4 { font-size: 5.5cqw; margin-bottom: 1cqw; }
+.recipe .cols { display: grid; grid-template-columns: 1fr 1.4fr; gap: 4cqw;
+  padding: 3cqw 8cqw 8cqw; font: 2.5cqw/1.6 'Nata Sans', sans-serif; }
+.recipe .cols p { margin-bottom: 1.5cqw; }
+.recipe ul { list-style: none; }
+
+/* Tilted, taped photos */
+.picnic .item:has(img[src*="photo-1"]) { rotate: 6deg; }
+.picnic .item:has(img[src*="photo-2"]) { rotate: -8deg; }
+.picnic .item:has(img[src*="photo-"])::before { content: ""; position: absolute; z-index: 1;
+  top: -3%; left: 35%; width: 30%; height: 7%; background: rgba(247,240,218,.75); rotate: -4deg; }
+
+@media (max-width: 820px) {
+  .recipe { left: 3%; width: 94%; top: 20%; }
+  .recipe .cols { grid-template-columns: 1fr; font-size: 3.6cqw; }
+}
+
+.flip a.btn-lime { font-family: 'Nata Sans', sans-serif; }

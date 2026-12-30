@@ -13,5 +13,7 @@ export const trinkets = [
   { file: 'worm', x: 78.5, y: 56, w: 19.5, fact: 'Say something about your drawing style.' },
   { file: 'apple-red', x: 61, y: 57, w: 14 },
   { file: 'apple-yellow', x: 53, y: 62, w: 13 },
-  { file: 'phone', x: 16.5, y: 74, w: 26, text: 'Contact me!', href: 'mailto:jacobaudree@gmail.com' },
+  { file: 'phone', x: 10, y: 92, w: 26, text: 'Contact me!', href: 'mailto:jacobaudree@gmail.com' },
+  { file: 'photo-1', x: 65, y: 35, w: 26 },
+{ file: 'photo-2', x: 26, y: 65, w: 21.5 },
 ];

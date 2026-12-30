@@ -15,8 +15,4 @@ export const trinkets = [
   { file: 'apple-yellow', x: 82, y: 83, w: 13 },
 ];
 
-export const polaroids = [
-  { file: 'polaroid-graphics', folder: 'graphics', title: 'Digital Graphics', x: 19.5, y: 20, w: 23 },
-  { file: 'polaroid-traditional', folder: 'traditional', title: 'Traditional Art', x: 71, y: 18, w: 25 },
-  { file: 'polaroid-digital', folder: 'digital-art', title: 'Digital Art', x: 58, y: 65.5, w: 25 },
-];
+
