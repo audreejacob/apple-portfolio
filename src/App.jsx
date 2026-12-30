@@ -1,3 +1,4 @@
+import { DesktopNote } from './components/DesktopNote';
 import './App.css';
 import { TypingAnimation } from './components/typing-animation';
 import { Work } from './components/Work';
